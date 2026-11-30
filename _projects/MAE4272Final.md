@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Fluids and Heat Transfer Laboratory Blade Design
+title: MAE 4272 Blade Design
 description: MAE 4272 Fluids and Heat Transfer Laboratory Blade Design
 technologies: [Computation]
 image: /assets/images/turbineimage.jpeg
