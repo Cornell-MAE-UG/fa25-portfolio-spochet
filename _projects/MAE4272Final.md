@@ -7,9 +7,9 @@ image: /assets/images/turbineimage.jpeg
 ---
 
 <figure>
-  <img src="/assets/images/turbinetest.jpeg"
-       alt="3D-printed wind turbine rotor mounted in the Big Blue suction wind tunnel"
-       style="max-width:100%; height:auto;">
+  <img src="{{ '/assets/images/turbinetest.jpeg' | relative_url }}"
+     alt="3D-printed wind turbine rotor mounted in the Big Blue suction wind tunnel"
+     style="max-width:100%; height:auto;">
   <figcaption>The 3D-printed SD7037 rotor mounted on the brake inside the Big Blue suction wind tunnel.</figcaption>
 </figure>
 
@@ -27,8 +27,8 @@ Testing and analysis
 We tested the printed blades in a suction wind tunnel at about 3.6, 4.1, and 4.5 m/s, measuring wind speed with a Pitot tube, rotation rate with a tachometer, and power by loading the rotor with a magnetic-particle brake. The blade reached a peak power coefficient of 0.22 near the design tip speed ratio and delivered 1.22 W at the brake. Over the tested wind speeds, it produced about 73% of the predicted power. Two findings stood out. First, the unloaded rotor spun 44 to 62% faster than predicted and began vibrating near 3000 rpm. A structural frequency analysis traced this to resonance, where the blade's second bending mode crosses the 3-per-revolution excitation at 3094 rpm. Second, the brake's torque calibration assumed the wrong coil, which we caught from the stall-current data and corrected. We then refitted the model to our measurements, which showed that two of our four hypotheses were not supported. Rig friction and brake-calibration uncertainty limited how precisely we could pin down the blade's true power (between 1.35 and 2.13 W). We proposed a second iteration with constrained free-wheel speed and blade frequencies, and recommended a static brake calibration before re-optimizing.
 
 <figure>
-  <img src="/assets/images/turbinegraph.png"
-       alt="Plot of measured brake power versus rotation rate compared with original and recalibrated model predictions"
+  <img src="{{ '/assets/images/turbinegraph.png' | relative_url }}"
+       alt="Turbine rotation rate compared with original BEM prediction"
        style="max-width:100%; height:auto;">
   <figcaption>Measured brake power (markers) vs. the original BEM prediction (dashed) and the model recalibrated on test data (solid), at three wind speeds.</figcaption>
 </figure>
