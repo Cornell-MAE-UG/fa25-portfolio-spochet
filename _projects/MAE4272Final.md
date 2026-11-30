@@ -6,12 +6,6 @@ technologies: [Computation]
 image: /assets/images/turbineimage.jpeg
 ---
 
-<figure>
-  <img src="{{ '/assets/images/turbinetest.jpeg' | relative_url }}"
-     alt="3D-printed wind turbine rotor mounted in the Big Blue suction wind tunnel"
-     style="max-width:100%; height:auto;">
-  <figcaption>The 3D-printed SD7037 rotor mounted on the brake inside the Big Blue suction wind tunnel.</figcaption>
-</figure>
 
 
 Project overview
@@ -21,6 +15,13 @@ Our team designed a three-blade small wind turbine rotor (6 in blades on a 1 in 
 Design process
 
 We modeled the rotor with blade element momentum (BEM) theory and used MATLAB to optimize ten variables at once: rotation speed, chord at four stations, and pitch at five. We compared ten airfoils under identical constraints. The SD7037 won (2.05 W versus 1.82 W for the runner-up and 1.37 W for our earlier NACA 4412 blade). The final design runs at 1494 rpm, with chord tapering from 31 mm to 11 mm and twist from about 23° at the root to −4° at the tip. Before testing, we wrote down four testable hypotheses (low-Reynolds-number drag, stall delay, peak power coefficient, and stress) so the experiment would check our assumptions rather than just confirm them.
+
+<figure>
+  <img src="{{ '/assets/images/turbinetest.jpeg' | relative_url }}"
+     alt="3D-printed wind turbine rotor mounted in the Big Blue suction wind tunnel"
+     style="max-width:100%; height:auto;">
+  <figcaption>The 3D-printed SD7037 rotor mounted on the brake inside the Big Blue suction wind tunnel.</figcaption>
+</figure>
 
 Testing and analysis
 
