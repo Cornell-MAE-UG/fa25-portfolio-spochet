@@ -2,7 +2,7 @@
 layout: project
 title: MAE 4272 Blade Design
 description: MAE 4272 Fluids and Heat Transfer Laboratory Blade Design
-technologies: [Computation]
+technologies: [MATLAB, ]
 image: /assets/images/turbineimage.jpeg
 ---
 
@@ -10,7 +10,7 @@ image: /assets/images/turbineimage.jpeg
 
 Project overview
 
-Our team designed a three-blade small wind turbine rotor (6 in blades on a 1 in hub) to maximize average shaft power in realistic wind, modeled as a Weibull distribution centered near 5 m/s. The design had to respect real hardware limits: a magnetic-particle brake with a fixed torque range, a 2000 rpm design speed cap, axial clearance limits, and the strength of 3D-printed Accura 25 resin. Our design predicted 2.05 W of mean power.
+Our team designed a three-blade small wind turbine rotor (6 inch blades on a 1 inch hub) to maximize average shaft power in realistic wind, modeled as a Weibull distribution centered near 5 m/s. The design had to respect real hardware limits: a magnetic-particle brake with a fixed torque range, a 2000 rpm design speed cap, axial clearance limits, and the strength of 3D-printed Accura 25 resin. Our design predicted 2.05 W of mean power.
 
 Design process
 
